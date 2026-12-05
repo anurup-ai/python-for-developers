@@ -99,6 +99,44 @@ Topics include:
 
 ---
 
+### 07. Python Decorators
+
+Understand how Python decorators work, from built-in decorators to creating custom and parameterized decorators.
+
+**Concepts Covered:**
+
+- Built-in decorators (`@staticmethod`)
+- Creating custom decorators
+- Wrapper functions
+- Passing `*args` and `**kwargs` to decorators
+- Parameterized decorators
+- Retry decorator with configurable attempts and delay
+- Combining multiple decorators
+- Decorator execution order
+
+[Explore Project 07](07-python-decorators/README.md)
+
+---
+
+### 08. Threading vs Multiprocessing
+
+Understand Python concurrency by comparing sequential execution, threading, and multiprocessing for I/O-bound and CPU-bound workloads.
+
+**Concepts Covered:**
+
+- Sequential execution
+- Python threading
+- ThreadPoolExecutor
+- Python multiprocessing
+- ProcessPoolExecutor
+- I/O-bound vs CPU-bound workloads
+- Performance comparison across execution approaches
+- Understanding the impact of the GIL
+
+[Explore Project 08](08-threading-vs-multiprocessing/README.md)
+
+---
+
 ## 🛠️ Prerequisites
 
 - Basic programming knowledge.
