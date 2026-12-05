@@ -1,4 +1,4 @@
-# Concept 5: Argument Packing
+# Argument Packing
 print("\nStatic Arguments")
 def add(a, b):
     return a + b

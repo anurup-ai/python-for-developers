@@ -2,53 +2,100 @@
 
 A practical, hands-on Python learning series designed for developers who want to strengthen their Python fundamentals, understand modern development workflows, and build production-ready applications.
 
-This repository contains standalone projects covering Python concepts, tools, techniques, and development practices through practical examples and experiments.
+This repository contains independent learning modules covering Python concepts, tools, techniques, and development practices through practical examples and experiments.
 
 ## 📚 Projects
 
 ### 01. Python Virtual Environments: `venv` vs `uv`
 
-Explore two approaches to managing Python environments and dependencies.
+Explore traditional and modern approaches to managing Python environments and dependencies.
 
-**What you'll learn:**
+Topics include:
 
-- Understanding Python virtual environments.
-- Creating environments using `venv`.
-- Managing dependencies using `pip`.
-- Getting started with Astral's `uv`.
-- Understanding `pyproject.toml` and `uv.lock`.
-- Comparing dependency installation workflows.
-- Benchmarking environment creation and dependency installation.
-
-**Hands-on comparison:** Traditional `venv + pip` workflow vs modern `uv` workflow.
+- Python virtual environments using `venv`.
+- Dependency management using `pip`.
+- Astral's `uv` package manager.
+- `pyproject.toml` and `uv.lock`.
+- Environment creation and dependency installation benchmarks.
 
 📖 [Read Project 01 – Detailed Guide](01-python-venv-vs-uv/README.md)
 
 ---
 
-### 02. 5 Python Concepts Every Developer Should Know
+### 02. Mutable vs Immutable Objects
 
-Explore five important Python concepts through focused, executable examples.
+Understand how Python objects behave when modified, copied, or passed between functions.
 
-**Topics covered:**
+Topics include:
 
-| #   | Concept                      | What you'll learn                                                                     |
-| --- | ---------------------------- | ------------------------------------------------------------------------------------- |
-| 01  | Mutable vs Immutable Objects | Object mutability, references, shallow and deep copies                                |
-| 02  | Equality vs Identity         | Understanding `==`, `is`, and object identity                                         |
-| 03  | Python Scope – LEGB Rule     | Local, Enclosing, Global, and Built-in scopes                                         |
-| 04  | Iterators vs Generators      | Iteration, `yield`, custom iterators, and generators                                  |
-| 05  | Python Decorators            | Function wrapping, custom decorators, built-in decorators, and practical applications |
+- Mutable and immutable objects.
+- Object references and assignments.
+- Shallow copy vs deep copy.
+- Mutable objects passed to functions.
 
-**Learning approach:**
+📖 [Read Project 02 – Detailed Guide](02-mutable-vs-immutable/README.md)
 
-- Understand the concept.
-- Explore small Python examples.
-- Run and experiment with the code.
-- Understand practical applications.
-- Apply the concepts to real-world development scenarios.
+---
 
-📖 [Read Project 02 – Detailed Guide](02-5-python-concepts-every-developer-should-know/README.md)
+### 03. Equality vs Identity
+
+Understand the difference between comparing object values and checking object identity.
+
+Topics include:
+
+- Equality operator (`==`).
+- Identity operator (`is`).
+- Object identity using `id()`.
+- Comparing integers and lists.
+
+📖 [Read Project 03 – Detailed Guide](03-equality-vs-identity/README.md)
+
+---
+
+### 04. Python Nested Functions
+
+Explore how functions can be defined inside other functions and access enclosing variables.
+
+Topics include:
+
+- Nested functions.
+- Inner and outer functions.
+- Accessing enclosing variables.
+- Organizing related functionality.
+
+📖 [Read Project 04 – Detailed Guide](04-nested-functions/README.md)
+
+---
+
+### 05. Python Scope – LEGB Rule
+
+Understand how Python resolves variable names using its scope resolution mechanism.
+
+Topics include:
+
+- Local scope.
+- Enclosing scope.
+- Global scope.
+- Built-in scope.
+- The `global` keyword.
+- LEGB lookup order.
+
+📖 [Read Project 05 – Detailed Guide](05-python-scope-legb/README.md)
+
+---
+
+### 06. Python Argument Packing
+
+Learn how to write flexible functions that accept variable numbers of arguments.
+
+Topics include:
+
+- Static positional arguments.
+- Variable positional arguments (`*args`).
+- Variable keyword arguments (`**kwargs`).
+- Combining positional and keyword arguments.
+
+📖 [Read Project 06 – Detailed Guide](06-argument-packing/README.md)
 
 ---
 
@@ -75,9 +122,9 @@ This repository follows a practical, developer-oriented learning approach:
 
 This repository will continue to grow with additional projects covering:
 
-- Python programming fundamentals.
 - Advanced Python concepts.
 - Object-oriented programming.
+- Iterators, generators, and decorators.
 - Python concurrency and asynchronous programming.
 - API development using FastAPI.
 - Testing and code quality.
