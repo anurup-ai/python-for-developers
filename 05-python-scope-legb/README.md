@@ -1,4 +1,4 @@
-# Concept 4: Python Scope – LEGB Rule
+# Python Scope – LEGB Rule
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Concept 3: Python Nested Functions
+# Python Nested Functions
 
 ## Overview
 

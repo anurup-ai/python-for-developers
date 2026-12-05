@@ -1,4 +1,4 @@
-# Concept 2: Equality vs Identity
+# Equality vs Identity
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Concept 2: Equality vs Identity
+# Equality vs Identity
 
 print("~" * 50)
 print("== VS IS: EQUALITY VS IDENTITY")

@@ -1,4 +1,4 @@
-# Concept 4: Python Scope - LEGB Rule
+# Python Scope - LEGB Rule
 
 print("~" * 50)
 print("PYTHON SCOPE: LEGB RULE")

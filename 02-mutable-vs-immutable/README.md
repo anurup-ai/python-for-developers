@@ -1,4 +1,4 @@
-# Concept 1: Mutable vs Immutable Objects
+# Mutable vs Immutable Objects
 
 ## Overview
 

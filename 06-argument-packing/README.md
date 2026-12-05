@@ -1,4 +1,4 @@
-# Concept 5: Argument Packing – `*args` and `**kwargs`
+# Argument Packing – `*args` and `**kwargs`
 
 ## Overview
 
