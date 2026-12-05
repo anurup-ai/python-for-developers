@@ -1,8 +1,8 @@
 # Concept 4: Python Scope - LEGB Rule
 
-print("=" * 50)
+print("~" * 50)
 print("PYTHON SCOPE: LEGB RULE")
-print("=" * 50)
+print("~" * 50)
 
 
 # Example 1: Local Scope

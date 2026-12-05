@@ -1,8 +1,8 @@
 # Concept 2: Equality vs Identity
 
-print("=" * 50)
+print("~" * 50)
 print("== VS IS: EQUALITY VS IDENTITY")
-print("=" * 50)
+print("~" * 50)
 
 
 # Example 1: Integer comparison
