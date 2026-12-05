@@ -14,24 +14,21 @@ Both implementations use the same application dependencies to make the compariso
 ## Project Structure
 
 ```text
-01-python-venv-vs-uv/
-│
-├── venv-demo/
-│   ├── main.py
-│   └── requirements.txt
-│
-├── uv-demo/
+.
+├── .gitignore
+├── README.md
+├── benchmarks
+│   ├── benchmark-uv.ps1
+│   ├── benchmark-uv.sh
+│   ├── benchmark-venv.ps1
+│   └── benchmark-venv.sh
+├── uv-demo
 │   ├── main.py
 │   ├── pyproject.toml
 │   └── uv.lock
-│
-├── benchmarks/
-│   ├── benchmark-venv.sh
-│   ├── benchmark-uv.sh
-│   ├── benchmark-venv.ps1
-│   └── benchmark-uv.ps1
-│
-└── README.md
+└── venv-demo
+    ├── main.py
+    └── requirements.txt
 ```
 
 **Note:** `.venv/` directories are generated during setup and should not be committed to GitHub.
